@@ -1,0 +1,9 @@
+run_id,risk,failed,workflow
+r01,0.12,0,lookup
+r02,0.76,1,lookup
+r03,0.34,0,returns
+r04,0.27,1,returns
+r05,0.98,1,lookup
+r06,0.84,1,lookup
+r07,0.64,0,lookup
+r08,0.09,0,returns
